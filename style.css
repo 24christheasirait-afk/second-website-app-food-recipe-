@@ -1,0 +1,216 @@
+
+/* Color Palette:
+    --maroon: #800000;
+    --cream: #F5F5DC;
+    --white: #FFFFFF;
+    --dark-text: #333333;
+*/
+
+:root {
+    --maroon: #800000;
+    --cream: #F5F5DC;
+    --white: #FFFFFF;
+    --dark-text: #333333;
+    --font-primary: 'Playfair Display', serif;
+    --font-secondary: 'Raleway', sans-serif;
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-secondary);
+    line-height: 1.6;
+    color: var(--dark-text);
+    background-color: var(--cream); /* Cream background for the old money feel */
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Typography */
+h1, h3 {
+    font-family: var(--font-primary);
+    color: var(--maroon);
+    margin-bottom: 0.5em;
+}
+
+h1 {
+    font-size: 3.5rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+
+/* --- Header/Navbar (same as before) --- */
+header {
+    background-color: var(--white);
+    color: var(--maroon);
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-primary);
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+nav a {
+    color: var(--dark-text);
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s;
+    font-weight: 400;
+}
+
+nav a:hover {
+    color: var(--maroon);
+}
+
+.emoji {
+    font-size: 1.2em;
+}
+
+/* --- Hero Section (same as before) --- */
+.hero {
+    background-color: var(--white);
+    padding: 8rem 0;
+    text-align: center;
+    border-bottom: 5px solid var(--maroon);
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cta-button {
+    /* Reused button style */
+    background-color: var(--maroon);
+    color: var(--white);
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 2rem;
+    transition: background-color 0.3s, transform 0.1s;
+    border-radius: 5px;
+}
+
+.cta-button:hover {
+    background-color: #A00000;
+    transform: translateY(-2px);
+}
+
+/* --- Generator Section (Recipe) --- */
+.generator-section {
+    padding: 4rem 0;
+    text-align: center;
+}
+/* ... existing generator styles ... */
+
+.recipe-card {
+    background-color: var(--white);
+    border: 2px solid var(--maroon);
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 2rem;
+    min-height: 200px;
+    text-align: left;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Mini Game Section Styles --- */
+.minigame-section {
+    background-color: var(--white);
+    padding: 4rem 0;
+    text-align: center;
+    border-top: 2px solid var(--maroon);
+}
+
+.game-area {
+    background-color: var(--cream);
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px dashed var(--maroon);
+    margin-top: 20px;
+}
+
+.target-ingredients h4, .pantry-options h4 {
+    color: var(--dark-text);
+    font-family: var(--font-secondary);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+#targetList {
+    font-size: 2rem; /* Make emojis big */
+    margin-bottom: 20px;
+    display: block;
+    min-height: 40px;
+}
+
+.pantry-options {
+    margin: 20px 0;
+    border-top: 1px solid var(--maroon);
+    padding-top: 15px;
+}
+
+.pantry-item {
+    display: inline-block;
+    cursor: pointer;
+    padding: 10px 15px;
+    margin: 5px;
+    font-size: 2rem;
+    border: 2px solid var(--dark-text);
+    border-radius: 8px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.pantry-item:hover {
+    background-color: #E0E0C4; /* Light cream hover */
+    transform: scale(1.05);
+}
+
+.pantry-item.correct {
+    border-color: green;
+    background-color: #D4EDDA;
+}
+
+.pantry-item.incorrect {
+    border-color: red;
+    background-color: #F8D7DA;
+    opacity: 0.5;
+    pointer-events: none; /* Disable incorrect ones after click */
+}
+
+/* --- Footer (same as before) --- */
+footer {
+    background-color: var(--maroon);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.9rem;
+}
+
+/* Responsive adjustments (same as before) */
+@media (max-width: 768px) {
+    /* ... existing media query styles ... */
+}

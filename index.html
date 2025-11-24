@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily Palate | Your Elegant Recipe Curator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span class="emoji">🍽️</span> The Daily Palate
+        </div>
+        <nav>
+            <a href="#generator">Get Idea</a>
+            <a href="#minigame">Mini Game</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>What's For Dinner Tonight?</h1>
+            <h2>Find your next delicious, no-fuss meal idea. From elegant steak to trending TikTok recipes.</h2>
+            <button class="cta-button" onclick="document.getElementById('generator').scrollIntoView({behavior: 'smooth'})">
+                Discover Your Dish <span class="emoji">✨</span>
+            </button>
+        </div>
+    </section>
+
+    <section class="generator-section" id="generator">
+        <div class="container">
+            <h3>Feeling Uninspired? Let Us Curate! 👩‍🍳</h3>
+            <p>Tell us what kind of meal you need an idea for:</p>
+
+            <div class="input-group">
+                <select id="mealType">
+                    <option value="breakfast">Brunch / Breakfast</option>
+                    <option value="lunch">School/Work Lunch Box</option>
+                    <option value="dinner">Elegant Dinner</option>
+                    <option value="trendy">Quick & Trendy</option>
+                    <option value="fancy">Fancy Weekend Meal</option>
+                </select>
+                <button id="generateBtn">Get Recipe Idea! 🍎</button>
+            </div>
+
+            <div class="recipe-card" id="recipeOutput">
+                <p class="placeholder-text">Press the button to get your first elegant idea! 🥂</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="minigame-section" id="minigame">
+        <div class="container">
+            <h3>The Pantry Challenge! 🧠</h3>
+            <p>Can you find the right ingredients for **Spaghetti Aglio e Olio**?</p>
+            
+            <div class="game-area">
+                <div class="target-ingredients">
+                    <h4>Ingredients Needed:</h4>
+                    <p id="targetList"></p>
+                </div>
+
+                <div class="pantry-options" id="pantryOptions">
+                    <h4>Your Pantry: Click the right ones!</h4>
+                    </div>
+
+                <button id="startGameBtn" class="cta-button">Start Challenge! 🔥</button>
+                
+                <div id="gameFeedback" class="recipe-card" style="margin-top: 15px; border-color: var(--dark-text);">
+                    <p class="placeholder-text" style="text-align: center; padding-top: 0;">Click Start to begin the game!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 The Daily Palate. Taste Elegance, Everyday.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
